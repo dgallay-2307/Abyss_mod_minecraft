@@ -161,17 +161,20 @@ Disponibles avec les permissions opérateur (niveau 2) pour tester ou explorer r
 
 ## 🛠️ Installation & Compilation
 
+### Télécharger le mod (`.jar`)
+Les versions compilées (`abyssalrealm-<version>.jar`) sont générées et publiées automatiquement dans l'onglet **[Releases](https://github.com/dgallay-2307/Abyss_mod_minecraft/releases)** à chaque `push` sur `main` (auto-incrémentation `0.1.0` → `0.1.1` → `0.1.2`… ; modifier `mod_version` dans `gradle.properties` permet de passer à `0.2.0`, `1.0.0`, etc.).
+
 ### Prérequis
 - **Minecraft** `1.20.1`
 - **Fabric Loader** `>= 0.15.0` (testé avec `0.15.11`)
 - **Fabric API** (`0.92.2+1.20.1`)
 - **Java 17** (OpenJDK 17)
 
-### Compiler le mod (`.jar`)
+### Compiler le mod localement (`.jar`)
 ```bash
 ./gradlew build
 ```
-Le fichier compilé est généré dans `build/libs/abyssalrealm-1.0.0.jar`. Il suffit ensuite de le placer dans votre dossier `mods/` avec Fabric API.
+Le fichier compilé est généré dans `build/libs/abyssalrealm-<version>.jar`. Il suffit ensuite de le placer dans votre dossier `mods/` avec Fabric API.
 
 ### Lancer un client Minecraft de test
 ```bash
