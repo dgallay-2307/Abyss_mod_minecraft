@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "L L",
+    "EFE"
+  ],
+  "key": {
+    "L": {
+      "item": "abyssalrealm:fireproof_ash_leather"
+    },
+    "E": {
+      "item": "abyssalrealm:ember_feather"
+    },
+    "F": {
+      "item": "abyssalrealm:fireproof_ash_leather"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:ash_boots",
+    "count": 1
+  }
+}

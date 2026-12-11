@@ -5,6 +5,7 @@ import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.damage.DamageSource;
 import net.minecraft.entity.effect.StatusEffectInstance;
 import net.minecraft.entity.effect.StatusEffects;
+import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.entity.projectile.thrown.ThrownItemEntity;
 import net.minecraft.item.Item;
 import net.minecraft.item.ItemStack;
@@ -34,9 +35,11 @@ public class CrystalShardEntity extends ThrownItemEntity {
     protected void onEntityHit(EntityHitResult entityHitResult) {
         super.onEntityHit(entityHitResult);
         if (!this.getWorld().isClient()) {
-            if (entityHitResult.getEntity() instanceof LivingEntity target && !AbyssalFaction.isAlly(target)) {
+            boolean friendlyFire = !(this.getOwner() instanceof PlayerEntity) && AbyssalFaction.isAlly(entityHitResult.getEntity());
+            if (entityHitResult.getEntity() instanceof LivingEntity target && target != this.getOwner() && !friendlyFire) {
                 DamageSource source = this.getWorld().getDamageSources().thrown(this, this.getOwner());
-                target.damage(source, 6.0F);
+                float dmg = (this.getOwner() instanceof PlayerEntity) ? 8.0F : 6.0F;
+                target.damage(source, dmg);
                 // Slowness II for 5 seconds (100 ticks)
                 target.addStatusEffect(new StatusEffectInstance(StatusEffects.SLOWNESS, 100, 1));
             }

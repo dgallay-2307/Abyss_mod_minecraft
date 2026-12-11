@@ -4,6 +4,7 @@ import com.abyssalrealm.AbyssalRealm;
 import com.abyssalrealm.entity.attack.*;
 import com.abyssalrealm.entity.boss.ForgedTitanBossEntity;
 import com.abyssalrealm.entity.boss.VoidArchonBossEntity;
+import com.abyssalrealm.entity.projectile.*;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricDefaultAttributeRegistry;
 import net.fabricmc.fabric.api.object.builder.v1.entity.FabricEntityTypeBuilder;
 import net.minecraft.entity.EntityDimensions;
@@ -226,6 +227,57 @@ public class ModEntities {
                     .dimensions(EntityDimensions.fixed(1.0F, 3.0F))
                     .trackRangeBlocks(96)
                     .trackedUpdateRate(2)
+                    .build()
+    );
+
+    // Player Throwable & Arrow Projectiles
+    public static final EntityType<SporeBombEntity> SPORE_BOMB = Registry.register(
+            Registries.ENTITY_TYPE,
+            new Identifier(AbyssalRealm.MOD_ID, "spore_bomb"),
+            FabricEntityTypeBuilder.<SporeBombEntity>create(SpawnGroup.MISC, SporeBombEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.25F, 0.25F))
+                    .trackRangeBlocks(64)
+                    .trackedUpdateRate(10)
+                    .build()
+    );
+
+    public static final EntityType<LightFlaskEntity> LIGHT_FLASK = Registry.register(
+            Registries.ENTITY_TYPE,
+            new Identifier(AbyssalRealm.MOD_ID, "light_flask"),
+            FabricEntityTypeBuilder.<LightFlaskEntity>create(SpawnGroup.MISC, LightFlaskEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.25F, 0.25F))
+                    .trackRangeBlocks(64)
+                    .trackedUpdateRate(10)
+                    .build()
+    );
+
+    public static final EntityType<ShadowPearlEntity> SHADOW_PEARL = Registry.register(
+            Registries.ENTITY_TYPE,
+            new Identifier(AbyssalRealm.MOD_ID, "shadow_pearl"),
+            FabricEntityTypeBuilder.<ShadowPearlEntity>create(SpawnGroup.MISC, ShadowPearlEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.25F, 0.25F))
+                    .trackRangeBlocks(64)
+                    .trackedUpdateRate(10)
+                    .build()
+    );
+
+    public static final EntityType<SporeArrowEntity> SPORE_ARROW = Registry.register(
+            Registries.ENTITY_TYPE,
+            new Identifier(AbyssalRealm.MOD_ID, "spore_arrow"),
+            FabricEntityTypeBuilder.<SporeArrowEntity>create(SpawnGroup.MISC, SporeArrowEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.5F, 0.5F))
+                    .trackRangeBlocks(64)
+                    .trackedUpdateRate(20)
+                    .build()
+    );
+
+    public static final EntityType<EmberArrowEntity> EMBER_ARROW = Registry.register(
+            Registries.ENTITY_TYPE,
+            new Identifier(AbyssalRealm.MOD_ID, "ember_arrow"),
+            FabricEntityTypeBuilder.<EmberArrowEntity>create(SpawnGroup.MISC, EmberArrowEntity::new)
+                    .dimensions(EntityDimensions.fixed(0.5F, 0.5F))
+                    .trackRangeBlocks(64)
+                    .trackedUpdateRate(20)
                     .build()
     );
 

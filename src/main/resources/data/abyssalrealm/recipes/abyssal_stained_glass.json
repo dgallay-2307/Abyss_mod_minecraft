@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " G ",
+    "DPG",
+    " G "
+  ],
+  "key": {
+    "G": {
+      "item": "minecraft:glass"
+    },
+    "D": {
+      "item": "abyssalrealm:firefly_dust"
+    },
+    "P": {
+      "item": "abyssalrealm:crystal_prism"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:abyssal_stained_glass",
+    "count": 4
+  }
+}

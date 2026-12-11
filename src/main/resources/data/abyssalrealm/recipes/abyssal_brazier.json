@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " M ",
+    "ICI",
+    "CCC"
+  ],
+  "key": {
+    "M": {
+      "item": "abyssalrealm:purple_magma_gland"
+    },
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "C": {
+      "item": "abyssalrealm:citadel_stone"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:abyssal_brazier",
+    "count": 1
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "JJ",
+    "JJ"
+  ],
+  "key": {
+    "J": {
+      "item": "abyssalrealm:bioluminescent_jelly"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:luminous_jelly_block",
+    "count": 1
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ECE",
+    "SRS",
+    "SSS"
+  ],
+  "key": {
+    "E": {
+      "item": "abyssalrealm:eclipse_essence"
+    },
+    "C": {
+      "item": "abyssalrealm:purple_crystal_block"
+    },
+    "S": {
+      "item": "abyssalrealm:citadel_stone"
+    },
+    "R": {
+      "item": "abyssalrealm:abyssal_carpet"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:abyssal_throne",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "RMR",
+    "MHM",
+    "RMR"
+  ],
+  "key": {
+    "R": {
+      "item": "abyssalrealm:void_rock_core"
+    },
+    "M": {
+      "item": "abyssalrealm:purple_magma_gland"
+    },
+    "H": {
+      "item": "abyssalrealm:eclipse_heart"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:titan_summon_core",
+    "count": 1
+  }
+}

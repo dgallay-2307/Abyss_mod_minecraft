@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "MAM",
+    "MSM",
+    "M M"
+  ],
+  "key": {
+    "M": {
+      "item": "abyssalrealm:void_membrane"
+    },
+    "S": {
+      "item": "abyssalrealm:void_silk"
+    },
+    "A": {
+      "item": "abyssalrealm:aetherium_ingot"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:void_glider_cloak",
+    "count": 1
+  }
+}

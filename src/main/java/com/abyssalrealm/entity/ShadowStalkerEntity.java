@@ -1,7 +1,9 @@
 package com.abyssalrealm.entity;
 
+import com.abyssalrealm.item.ModItems;
 import net.minecraft.entity.Entity;
 import net.minecraft.entity.EntityType;
+import net.minecraft.entity.EquipmentSlot;
 import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.ai.RangedAttackMob;
 import net.minecraft.entity.ai.goal.*;
@@ -43,9 +45,15 @@ public class ShadowStalkerEntity extends HostileEntity implements RangedAttackMo
         this.targetSelector.add(2, new ActiveTargetGoal<>(this, PlayerEntity.class, true));
     }
 
+    private boolean isProtectedByArchonCrown(LivingEntity target) {
+        return target != null
+                && target != this.getAttacker()
+                && target.getEquippedStack(EquipmentSlot.HEAD).isOf(ModItems.ARCHON_CROWN);
+    }
+
     @Override
     public boolean canTarget(LivingEntity target) {
-        if (AbyssalFaction.isAlly(target)) {
+        if (AbyssalFaction.isAlly(target) || isProtectedByArchonCrown(target)) {
             return false;
         }
         return super.canTarget(target);
@@ -53,7 +61,7 @@ public class ShadowStalkerEntity extends HostileEntity implements RangedAttackMo
 
     @Override
     public void setTarget(LivingEntity target) {
-        if (AbyssalFaction.isAlly(target)) {
+        if (AbyssalFaction.isAlly(target) || isProtectedByArchonCrown(target)) {
             return;
         }
         super.setTarget(target);

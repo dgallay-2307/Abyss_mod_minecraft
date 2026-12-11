@@ -2,7 +2,7 @@
 
 **Abyssal Realm** est un mod **Minecraft Fabric 1.20.1** (Java 17, Yarn mappings) qui ajoute une nouvelle dimension souterraine et bioluminescente complète : **le Royaume Abyssal**.
 
-Le mod introduit **3 biomes équilibrés**, **34 blocs** (terrain, végétation, minerais, cristaux et mobilier gothique interactif), **16 créatures**, **2 donjons monumentaux**, **2 boss majeurs à mécaniques complexes**, **7 effets d'attaques 3D personnalisés**, un **set complet d'équipement en Aetherium** et une **arme légendaire**, tous accompagnés de leurs **modèles 3D Blockbench (`.bbmodel`)** et textures sur mesure.
+Le mod introduit **3 biomes équilibrés**, **35 blocs** (terrain, végétation, minerais, cristaux, bloc de gelée rebondissant et mobilier gothique interactif), **16 créatures avec drops uniques**, **2 donjons monumentaux**, **2 boss majeurs ré-invocables**, **7 effets d'attaques 3D personnalisés**, un **set complet en Aetherium**, l'**Armure du Titan Forgé** et de nombreuses **armes & artefacts légendaires**, tous accompagnés de leurs **modèles 3D Blockbench (`.bbmodel`)** et textures sur mesure.
 
 ---
 
@@ -88,7 +88,11 @@ Un manoir gothique abyssal entièrement meublé avec tours jumelles, vitraux aby
   - **Phase 1 (100 % → 60 % PV)** : Combats au corps à corps et **Ondes de Choc du Vide** au sol.
   - **Phase 2 (60 % → 25 % PV)** : **Invulnérable aux projectiles**, pluie de **Foudre du Vide** et invocation de **Rôdeurs d'Ombre**.
   - **Phase 3 (< 25 % PV)** : Mode rage et invocation de **Singularités du Vide** (effet trou noir attirant le joueur).
-- **Récompense** : **Lame du Vide** (*Void Blade*).
+- **Récompenses** :
+  - **Lame du Vide** (*Void Blade* — clic-droit : *Dash du Vide*).
+  - **Couronne de l'Archonte** (casque donnant *Vision Nocturne*, rend les *Rôdeurs d'Ombre* neutres, et **Sneak + Clic-Droit** en main invoque une *Singularité du Vide* miniature).
+  - **Essences d'Éclipse** (craft du *Trône du Vide* et des *Bannières de l'Éclipse*).
+  - *Ré-invocable en survie avec le **Sceau de l'Archonte**.*
 
 ### 2. Le Grand Colisée Astral — `65×65×22`
 Un amphithéâtre monumental romano-abyssal avec gradins, 4 grandes arches voûtées d'entrée, colonnade extérieure à deux étages, 4 tours de garde ornées de *Cristaux Astraux* contenant des coffres de loot, et un autel de forge central.
@@ -97,7 +101,12 @@ Un amphithéâtre monumental romano-abyssal avec gradins, 4 grandes arches voût
   - Fait jaillir des **Pics de Cristal** 3D du sol vers sa cible.
   - Tire un **Rayon Laser Sonique** 3D dévastateur.
   - Fait apparaître des **pièges de Magma Violet** sous les pieds du joueur.
-- **Récompense** : **Noyaux Abyssaux** (permettant de crafter le **Bloc de Noyau Abyssal**, bloc lumineux quasi incassable).
+- **Récompenses** :
+  - **Noyaux Abyssaux** (craft du **Bloc de Noyau Abyssal**, devenu **Autel de Réparation** : clic-droit avec un équipement abyssal / Aetherium / Lame du Vide → **réparation complète instantanée** !).
+  - **Marteau Forgé du Titan** (minage en zone **3×3** + clic-droit fait jaillir une ligne de **Pics de Cristal 3D** !).
+  - **Cœur Laser du Titan** (clic-droit tire le **Rayon Laser Sonique 3D** transperçant les ennemis sur 22 blocs !).
+  - **Plaques Forgées du Titan** (améliorent l'armure en Aetherium en **Armure du Titan Forgé** : +4 cœurs max, immunité feu/lave/magma violet et Résistance I en set complet !).
+  - *Ré-invocable en survie avec le **Noyau d'Éveil du Titan**.*
 
 ---
 
@@ -113,13 +122,18 @@ Un onglet créatif dédié **Royaume Abyssal** (`abyssalrealm:abyssal_realm_grou
 - **Lame du Vide** (`abyssalrealm:void_blade`) : arme légendaire ignifuge lâchée par l'Archonte du Vide.
   - **Capacité active (Clic-Droit)** : *Dash du Vide* qui propulse le joueur vers l'avant dans une traînée de particules et fauche tous les ennemis dans la zone (`14` dégâts + recul, recharge de `3` secondes).
 - **Cœur d'Éclipse** (`abyssalrealm:eclipse_heart`) : active le Portail des Abysses.
-- **Noyau Abyssal** (`abyssalrealm:abyssal_core`) : récompense du Titan Forgé, sert à fabriquer le *Bloc de Noyau Abyssal*.
+- **Noyau Abyssal** (`abyssalrealm:abyssal_core`) : récompense du Titan Forgé, sert à fabriquer le **Bloc de Noyau Abyssal** (clic-droit avec un outil/armure abyssal → **réparation complète instantanée**) et à améliorer l'armure en Aetherium en **Armure du Titan Forgé**.
+- **Drops uniques & crafts pour les 16 créatures** :
+  - *Forêt Luminescente* : **Venaison / Steak de Minuit** (*Vision Nocturne*), **Bois Lumineux** (*Lustres*), **Gelée Bioluminescente** (*Chute Lente*, **Bloc de Gelée Lumineuse** rebondissant & **Élixir de Lévitation**), **Poudre de Luciole** (**Flasque de Lumière**, **Élixir de Vision Nocturne**, *Vitraux*), **Soie du Vide** (**Grappin des Voûtes**, *Tapis*, *Bannières*), **Glande à Spores** (**Bombe à Spores** & **Flèches de Spores**).
+  - *Pics de Cristal* : **Carapace Cristalline** (**Bouclier de Cristal** renvoyant les dégâts), **Membrane du Vide** (répare les Élytres & craft la **Cape de Planeur du Vide**), **Prisme de Cristal** (**Bâton Cristallin** & *Cristal Astral*), **Étincelle Prismatique** (**Boussole des Donjons Abyssaux**), **Croc d'Obsidienne** (**Dagues d'Obsidienne** rapides à effet *Wither II*).
+  - *Terres Corrompues* : **Cuir Ignifuge** (**Bottes de Cendre** immunisées au *Magma Violet*), **Plume de Braise** (combustible 12 items & **Flèches de Braise**), **Glande de Magma Violet** (**Orbe de Magma 3D** & *Brasero*), **Voile de Cendre** (**Cape de Fumée** : *Invisibilité + Vitesse II*).
+  - *Donjons / Transverses* : **Essence d'Ombre** (**Perle d'Ombre** sans dégâts de chute & mobilier du Manoir), **Cœur de Roche du Vide** (**Charme de Robustesse** & *Pierre/Piliers de la Citadelle*).
 
-### Blocs (34 blocs)
+### Blocs (35 blocs)
 - **Terrain & Biomes** : Herbe Bleu Nuit, Mousse Luminescente, Roche du Vide, Roche du Vide Fissurée, Pierre Calcinée, Cendre Calcinée, Bloc de Magma Violet, Minerai d'Aetherium.
 - **Flore & Cristaux** : Bûche & Planches de Bois d'Ombre, Feuilles Bioluminescentes, Bûche de Bois Pétrifié, Fougère Abyssale, Lianes de Spores, Racines Corrompues, Champignon des Abysses, Bloc/Pilier/Amas de Cristal Pourpre, Cristal Astral.
-- **Architecture & Mobilier du Manoir** : Pierre de la Citadelle, Pilier de la Citadelle, Vitrail Abyssal, Bibliothèque d'Ombre, Tapis Royal du Vide, Lustre du Vide, **Brasero Abyssal** (allumé avec flammes violettes/bleues/noires), Table en Bois d'Ombre, Chaise en Bois d'Ombre, **Trône du Vide** (s'asseoir par clic-droit), Bannière de l'Éclipse.
-- **Spéciaux** : Bloc de Noyau Abyssal, Portail des Abysses.
+- **Architecture & Mobilier du Manoir (tous craftables en survie)** : Pierre de la Citadelle, Pilier de la Citadelle, Vitrail Abyssal, Bibliothèque d'Ombre, Tapis Royal du Vide, Lustre du Vide, **Brasero Abyssal** (allumé avec flammes violettes/bleues/noires), Table en Bois d'Ombre, Chaise en Bois d'Ombre, **Trône du Vide** (s'asseoir par clic-droit), Bannière de l'Éclipse.
+- **Spéciaux** : **Bloc de Noyau Abyssal** (*Autel de Réparation instantanée*), **Bloc de Gelée Lumineuse** (rebondissant, annule les dégâts de chute), Portail des Abysses.
 
 ### Effets d'attaques 3D personnalisés (7 modèles)
 `crystal_shard_projectile`, `crystal_spike`, `magma_glob`, `titan_laser_beam`, `void_lightning`, `void_shockwave`, `void_singularity`.
@@ -139,8 +153,11 @@ Tous les fichiers sources `.bbmodel` (73 modèles) et leurs planches de rendu so
 ![Blocs décoratifs](blockbench-models/previews/deco_blocks_contact_sheet.png)
 ![Mobilier du Manoir](blockbench-models/previews/manor_blocks_contact_sheet.png)
 
-### Items, Armure & Attaques 3D
+### Items, Armures, Drops & Attaques 3D
 ![Items et armure en Aetherium](blockbench-models/previews/items_armor_contact_sheet.png)
+![Équipements de boss & armes 3D](blockbench-models/previews/boss_gear_contact_sheet.png)
+![Drops des 16 créatures](blockbench-models/previews/mob_drops_contact_sheet.png)
+![Objets craftés, flèches & consommables](blockbench-models/previews/crafted_items_contact_sheet.png)
 ![Effets d'attaques 3D](blockbench-models/previews/attacks_contact_sheet.png)
 
 ---

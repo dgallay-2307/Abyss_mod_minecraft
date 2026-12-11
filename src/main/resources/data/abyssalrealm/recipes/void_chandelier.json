@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " I ",
+    "ADA",
+    " D "
+  ],
+  "key": {
+    "I": {
+      "item": "minecraft:iron_ingot"
+    },
+    "A": {
+      "item": "abyssalrealm:luminous_antler"
+    },
+    "D": {
+      "item": "abyssalrealm:firefly_dust"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:void_chandelier",
+    "count": 2
+  }
+}

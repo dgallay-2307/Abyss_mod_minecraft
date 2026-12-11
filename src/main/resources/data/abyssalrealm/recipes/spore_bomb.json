@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "abyssalrealm:spore_gland"
+    },
+    {
+      "item": "abyssalrealm:spore_gland"
+    },
+    {
+      "item": "abyssalrealm:bioluminescent_jelly"
+    }
+  ],
+  "result": {
+    "item": "abyssalrealm:spore_bomb",
+    "count": 2
+  }
+}

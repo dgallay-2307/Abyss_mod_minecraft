@@ -10,6 +10,7 @@ import net.fabricmc.fabric.api.client.rendering.v1.EntityModelLayerRegistry;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.render.RenderLayer;
 import net.minecraft.client.render.entity.EmptyEntityRenderer;
+import net.minecraft.client.render.entity.FlyingItemEntityRenderer;
 
 public class AbyssalRealmClient implements ClientModInitializer {
     @Override
@@ -77,6 +78,13 @@ public class AbyssalRealmClient implements ClientModInitializer {
         EntityRendererRegistry.register(ModEntities.VOID_SINGULARITY, VoidSingularityEntityRenderer::new);
         EntityRendererRegistry.register(ModEntities.THRONE_SEAT, EmptyEntityRenderer::new);
 
+        // Player Throwable & Arrow Projectiles
+        EntityRendererRegistry.register(ModEntities.SPORE_BOMB, FlyingItemEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntities.LIGHT_FLASK, FlyingItemEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntities.SHADOW_PEARL, FlyingItemEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntities.SPORE_ARROW, AbyssalArrowEntityRenderer::new);
+        EntityRendererRegistry.register(ModEntities.EMBER_ARROW, AbyssalArrowEntityRenderer::new);
+
         // Block Render Layers
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.BIOLUMINESCENT_LEAVES, RenderLayer.getCutoutMipped());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.ABYSSAL_CORE_BLOCK, RenderLayer.getCutout());
@@ -97,5 +105,6 @@ public class AbyssalRealmClient implements ClientModInitializer {
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.PURPLE_CRYSTAL_PILLAR, RenderLayer.getTranslucent());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.ABYSSAL_PORTAL, RenderLayer.getTranslucent());
         BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.ASTRAL_CRYSTAL_BLOCK, RenderLayer.getTranslucent());
+        BlockRenderLayerMap.INSTANCE.putBlock(ModBlocks.LUMINOUS_JELLY_BLOCK, RenderLayer.getTranslucent());
     }
 }

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "VSV",
+    "VEV",
+    "V V"
+  ],
+  "key": {
+    "V": {
+      "item": "abyssalrealm:cinder_veil"
+    },
+    "S": {
+      "item": "abyssalrealm:void_silk"
+    },
+    "E": {
+      "item": "abyssalrealm:shadow_essence"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:smoke_cloak",
+    "count": 1
+  }
+}

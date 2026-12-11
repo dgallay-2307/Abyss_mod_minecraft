@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "F",
+    "S",
+    "E"
+  ],
+  "key": {
+    "F": {
+      "item": "abyssalrealm:obsidian_fang"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "E": {
+      "item": "abyssalrealm:ember_feather"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:ember_arrow",
+    "count": 4
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CPC",
+    "CWC",
+    " W "
+  ],
+  "key": {
+    "C": {
+      "item": "abyssalrealm:crystal_carapace"
+    },
+    "P": {
+      "item": "abyssalrealm:crystal_prism"
+    },
+    "W": {
+      "item": "abyssalrealm:shadow_wood_planks"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:crystal_shield",
+    "count": 1
+  }
+}

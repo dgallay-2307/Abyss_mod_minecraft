@@ -39,6 +39,7 @@ public class ModItemGroups {
                             entries.add(ModBlocks.CITADEL_STONE);
                             entries.add(ModBlocks.ASTRAL_CRYSTAL_BLOCK);
                             entries.add(ModBlocks.ABYSSAL_CORE_BLOCK);
+                            entries.add(ModBlocks.LUMINOUS_JELLY_BLOCK);
                             entries.add(ModBlocks.LUMINOUS_MOSS_BLOCK);
                             entries.add(ModBlocks.VOID_COBBLESTONE);
                             entries.add(ModBlocks.SCORCHED_ASH_BLOCK);
@@ -77,6 +78,58 @@ public class ModItemGroups {
                             entries.add(ModItems.AETHERIUM_CHESTPLATE);
                             entries.add(ModItems.AETHERIUM_LEGGINGS);
                             entries.add(ModItems.AETHERIUM_BOOTS);
+
+                            // Boss Rewards & Forged Titan Gear
+                            entries.add(ModItems.TITAN_FORGEHAMMER);
+                            entries.add(ModItems.TITAN_LASER_CORE);
+                            entries.add(ModItems.TITAN_FORGED_PLATING);
+                            entries.add(ModItems.TITAN_HELMET);
+                            entries.add(ModItems.TITAN_CHESTPLATE);
+                            entries.add(ModItems.TITAN_LEGGINGS);
+                            entries.add(ModItems.TITAN_BOOTS);
+                            entries.add(ModItems.ARCHON_CROWN);
+                            entries.add(ModItems.ECLIPSE_ESSENCE);
+                            entries.add(ModItems.ARCHON_SUMMON_SEAL);
+                            entries.add(ModItems.TITAN_SUMMON_CORE);
+
+                            // Mob Drops & Abyssal Food
+                            entries.add(ModItems.MIDNIGHT_VENISON);
+                            entries.add(ModItems.COOKED_MIDNIGHT_VENISON);
+                            entries.add(ModItems.LUMINOUS_ANTLER);
+                            entries.add(ModItems.BIOLUMINESCENT_JELLY);
+                            entries.add(ModItems.FIREFLY_DUST);
+                            entries.add(ModItems.VOID_SILK);
+                            entries.add(ModItems.SPORE_GLAND);
+                            entries.add(ModItems.CRYSTAL_CARAPACE);
+                            entries.add(ModItems.VOID_MEMBRANE);
+                            entries.add(ModItems.CRYSTAL_PRISM);
+                            entries.add(ModItems.PRISM_SPARK);
+                            entries.add(ModItems.OBSIDIAN_FANG);
+                            entries.add(ModItems.FIREPROOF_ASH_LEATHER);
+                            entries.add(ModItems.EMBER_FEATHER);
+                            entries.add(ModItems.PURPLE_MAGMA_GLAND);
+                            entries.add(ModItems.CINDER_VEIL);
+                            entries.add(ModItems.SHADOW_ESSENCE);
+                            entries.add(ModItems.VOID_ROCK_CORE);
+
+                            // Crafted Weapons, Gear, Utilities & Consumables
+                            entries.add(ModItems.LEVITATION_ELIXIR);
+                            entries.add(ModItems.NIGHT_VISION_ELIXIR);
+                            entries.add(ModItems.LIGHT_FLASK);
+                            entries.add(ModItems.CANOPY_GRAPPLING_HOOK);
+                            entries.add(ModItems.SPORE_BOMB);
+                            entries.add(ModItems.SPORE_ARROW);
+                            entries.add(ModItems.CRYSTAL_SHIELD);
+                            entries.add(ModItems.VOID_GLIDER_CLOAK);
+                            entries.add(ModItems.CRYSTAL_STAFF);
+                            entries.add(ModItems.ABYSSAL_DUNGEON_COMPASS);
+                            entries.add(ModItems.OBSIDIAN_DAGGERS);
+                            entries.add(ModItems.ASH_BOOTS);
+                            entries.add(ModItems.EMBER_ARROW);
+                            entries.add(ModItems.MAGMA_ORB);
+                            entries.add(ModItems.SMOKE_CLOAK);
+                            entries.add(ModItems.SHADOW_PEARL);
+                            entries.add(ModItems.RESILIENCE_CHARM);
 
                             // Spawn Eggs
                             entries.add(ModItems.SHADOW_STALKER_SPAWN_EGG);

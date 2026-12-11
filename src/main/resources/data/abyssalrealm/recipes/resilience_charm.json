@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " C ",
+    "RAR",
+    " C "
+  ],
+  "key": {
+    "R": {
+      "item": "abyssalrealm:void_rock_core"
+    },
+    "C": {
+      "item": "abyssalrealm:crystal_carapace"
+    },
+    "A": {
+      "item": "abyssalrealm:aetherium_ingot"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:resilience_charm",
+    "count": 1
+  }
+}

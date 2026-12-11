@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " F ",
+    " F ",
+    "ESE"
+  ],
+  "key": {
+    "F": {
+      "item": "abyssalrealm:obsidian_fang"
+    },
+    "E": {
+      "item": "abyssalrealm:shadow_essence"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:obsidian_daggers",
+    "count": 1
+  }
+}

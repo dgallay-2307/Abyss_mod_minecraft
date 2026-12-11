@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SES"
+  ],
+  "key": {
+    "S": {
+      "item": "abyssalrealm:void_silk"
+    },
+    "E": {
+      "item": "abyssalrealm:shadow_essence"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:abyssal_carpet",
+    "count": 3
+  }
+}

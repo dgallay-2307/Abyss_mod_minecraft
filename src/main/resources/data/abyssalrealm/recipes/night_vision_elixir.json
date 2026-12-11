@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "minecraft:glass_bottle"
+    },
+    {
+      "item": "abyssalrealm:firefly_dust"
+    },
+    {
+      "item": "abyssalrealm:firefly_dust"
+    },
+    {
+      "item": "abyssalrealm:glowing_abyss_mushroom"
+    }
+  ],
+  "result": {
+    "item": "abyssalrealm:night_vision_elixir",
+    "count": 1
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " PC",
+    " LP",
+    "L  "
+  ],
+  "key": {
+    "P": {
+      "item": "abyssalrealm:crystal_prism"
+    },
+    "C": {
+      "item": "abyssalrealm:prism_spark"
+    },
+    "L": {
+      "item": "abyssalrealm:shadow_wood_log"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:crystal_staff",
+    "count": 1
+  }
+}

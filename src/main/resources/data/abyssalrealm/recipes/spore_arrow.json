@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "G",
+    "S",
+    "F"
+  ],
+  "key": {
+    "G": {
+      "item": "abyssalrealm:spore_gland"
+    },
+    "S": {
+      "item": "minecraft:stick"
+    },
+    "F": {
+      "item": "minecraft:feather"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:spore_arrow",
+    "count": 4
+  }
+}

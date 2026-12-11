@@ -59,7 +59,10 @@ public class ModBlocks {
             new Block(FabricBlockSettings.copyOf(Blocks.AMETHYST_BLOCK).mapColor(MapColor.PURPLE).sounds(BlockSoundGroup.AMETHYST_BLOCK).luminance(state -> 14).strength(2.0F).nonOpaque()));
 
     public static final Block ABYSSAL_CORE_BLOCK = registerBlock("abyssal_core_block",
-            new Block(FabricBlockSettings.create().mapColor(MapColor.PURPLE).strength(55.0F, 3600000.0F).luminance(state -> 15).sounds(BlockSoundGroup.AMETHYST_BLOCK).nonOpaque()));
+            new AbyssalCoreBlock(FabricBlockSettings.create().mapColor(MapColor.PURPLE).strength(55.0F, 3600000.0F).luminance(state -> 15).sounds(BlockSoundGroup.AMETHYST_BLOCK).nonOpaque()));
+
+    public static final Block LUMINOUS_JELLY_BLOCK = registerBlock("luminous_jelly_block",
+            new LuminousJellyBlock(FabricBlockSettings.copyOf(Blocks.SLIME_BLOCK).mapColor(MapColor.CYAN).luminance(state -> 12).sounds(BlockSoundGroup.SLIME).strength(0.4F).nonOpaque()));
 
     public static final Block ABYSSAL_PORTAL = registerBlockWithoutItem("abyssal_portal",
             new AbyssalPortalBlock(FabricBlockSettings.copyOf(Blocks.NETHER_PORTAL).noCollision().luminance(state -> 11).strength(-1.0F, 3600000.0F).nonOpaque()));

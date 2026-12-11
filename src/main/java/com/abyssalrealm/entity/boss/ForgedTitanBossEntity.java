@@ -174,7 +174,10 @@ public class ForgedTitanBossEntity extends IronGolemEntity {
     @Override
     protected void dropEquipment(DamageSource source, int lootingMultiplier, boolean allowDrops) {
         super.dropEquipment(source, lootingMultiplier, allowDrops);
-        this.dropStack(new ItemStack(ModItems.ABYSSAL_CORE, 3));
+        this.dropStack(new ItemStack(ModItems.ABYSSAL_CORE, 3 + this.random.nextInt(3)));
+        this.dropStack(new ItemStack(ModItems.TITAN_FORGED_PLATING, 2 + this.random.nextInt(3)));
+        this.dropStack(new ItemStack(ModItems.TITAN_FORGEHAMMER));
+        this.dropStack(new ItemStack(ModItems.TITAN_LASER_CORE));
     }
 
     @Override

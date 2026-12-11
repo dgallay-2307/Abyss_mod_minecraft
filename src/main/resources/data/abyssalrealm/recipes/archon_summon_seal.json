@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "PHP",
+    "SPS"
+  ],
+  "key": {
+    "S": {
+      "item": "abyssalrealm:shadow_essence"
+    },
+    "P": {
+      "item": "abyssalrealm:crystal_prism"
+    },
+    "H": {
+      "item": "abyssalrealm:eclipse_heart"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:archon_summon_seal",
+    "count": 1
+  }
+}

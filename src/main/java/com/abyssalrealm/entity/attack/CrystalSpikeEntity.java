@@ -8,6 +8,7 @@ import net.minecraft.entity.LivingEntity;
 import net.minecraft.entity.data.DataTracker;
 import net.minecraft.entity.data.TrackedData;
 import net.minecraft.entity.data.TrackedDataHandlerRegistry;
+import net.minecraft.entity.player.PlayerEntity;
 import net.minecraft.nbt.NbtCompound;
 import net.minecraft.particle.ParticleTypes;
 import net.minecraft.sound.SoundCategory;
@@ -95,8 +96,11 @@ public class CrystalSpikeEntity extends Entity {
             Box hitBox = this.getBoundingBox().expand(0.65, 1.4, 0.65);
             List<LivingEntity> targets = this.getWorld().getNonSpectatingEntities(LivingEntity.class, hitBox);
             for (LivingEntity target : targets) {
-                if (target != this.owner && !AbyssalFaction.isAlly(target)) {
-                    if (this.owner != null) {
+                boolean friendlyFire = !(this.owner instanceof PlayerEntity) && AbyssalFaction.isAlly(target);
+                if (target != this.owner && !friendlyFire) {
+                    if (this.owner instanceof PlayerEntity playerOwner) {
+                        target.damage(this.getWorld().getDamageSources().playerAttack(playerOwner), 12.0F);
+                    } else if (this.owner != null) {
                         target.damage(this.getWorld().getDamageSources().mobAttack(this.owner), 9.0F);
                     } else {
                         target.damage(this.getWorld().getDamageSources().magic(), 9.0F);

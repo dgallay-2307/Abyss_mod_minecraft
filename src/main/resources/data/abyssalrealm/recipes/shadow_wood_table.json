@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "PPP",
+    "LEL"
+  ],
+  "key": {
+    "P": {
+      "item": "abyssalrealm:shadow_wood_planks"
+    },
+    "L": {
+      "item": "abyssalrealm:shadow_wood_log"
+    },
+    "E": {
+      "item": "abyssalrealm:shadow_essence"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:shadow_wood_table",
+    "count": 1
+  }
+}

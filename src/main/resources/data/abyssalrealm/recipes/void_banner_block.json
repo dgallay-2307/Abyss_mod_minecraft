@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SES",
+    "SSS",
+    " T "
+  ],
+  "key": {
+    "S": {
+      "item": "abyssalrealm:void_silk"
+    },
+    "E": {
+      "item": "abyssalrealm:eclipse_essence"
+    },
+    "T": {
+      "item": "minecraft:stick"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:void_banner_block",
+    "count": 2
+  }
+}

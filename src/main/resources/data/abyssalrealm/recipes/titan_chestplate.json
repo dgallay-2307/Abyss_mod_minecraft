@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " P ",
+    "PAP",
+    " C "
+  ],
+  "key": {
+    "P": {
+      "item": "abyssalrealm:titan_forged_plating"
+    },
+    "A": {
+      "item": "abyssalrealm:aetherium_chestplate"
+    },
+    "C": {
+      "item": "abyssalrealm:abyssal_core"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:titan_chestplate",
+    "count": 1
+  }
+}

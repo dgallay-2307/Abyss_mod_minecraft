@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " E ",
+    "EPE",
+    " E "
+  ],
+  "key": {
+    "E": {
+      "item": "abyssalrealm:shadow_essence"
+    },
+    "P": {
+      "item": "abyssalrealm:prism_spark"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:shadow_pearl",
+    "count": 2
+  }
+}

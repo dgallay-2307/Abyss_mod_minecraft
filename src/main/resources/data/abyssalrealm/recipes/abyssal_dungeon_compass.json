@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "SPS",
+    "PCP",
+    "SPS"
+  ],
+  "key": {
+    "S": {
+      "item": "abyssalrealm:shadow_essence"
+    },
+    "P": {
+      "item": "abyssalrealm:prism_spark"
+    },
+    "C": {
+      "item": "minecraft:compass"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:abyssal_dungeon_compass",
+    "count": 1
+  }
+}

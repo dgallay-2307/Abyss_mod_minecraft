@@ -1,0 +1,23 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " A ",
+    "SCS",
+    " S "
+  ],
+  "key": {
+    "A": {
+      "item": "abyssalrealm:aetherium_ingot"
+    },
+    "C": {
+      "item": "abyssalrealm:crystal_prism"
+    },
+    "S": {
+      "item": "abyssalrealm:void_silk"
+    }
+  },
+  "result": {
+    "item": "abyssalrealm:canopy_grappling_hook",
+    "count": 1
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "ingredients": [
+    {
+      "item": "abyssalrealm:purple_magma_gland"
+    },
+    {
+      "item": "abyssalrealm:purple_magma_gland"
+    },
+    {
+      "item": "abyssalrealm:ember_feather"
+    }
+  ],
+  "result": {
+    "item": "abyssalrealm:magma_orb",
+    "count": 2
+  }
+}

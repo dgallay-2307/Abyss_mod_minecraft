@@ -225,6 +225,8 @@ public class VoidArchonBossEntity extends HostileEntity {
     protected void dropEquipment(DamageSource source, int lootingMultiplier, boolean allowDrops) {
         super.dropEquipment(source, lootingMultiplier, allowDrops);
         this.dropStack(new ItemStack(ModItems.VOID_BLADE));
+        this.dropStack(new ItemStack(ModItems.ARCHON_CROWN));
+        this.dropStack(new ItemStack(ModItems.ECLIPSE_ESSENCE, 2 + this.random.nextInt(3)));
     }
 
     @Override

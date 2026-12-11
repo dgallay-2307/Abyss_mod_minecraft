@@ -2,12 +2,21 @@ package com.abyssalrealm.item;
 
 import com.abyssalrealm.AbyssalRealm;
 import com.abyssalrealm.entity.ModEntities;
+import com.abyssalrealm.entity.attack.MagmaGlobEntity;
+import com.abyssalrealm.entity.projectile.LightFlaskEntity;
+import com.abyssalrealm.entity.projectile.ShadowPearlEntity;
+import com.abyssalrealm.entity.projectile.SporeBombEntity;
 import net.fabricmc.fabric.api.item.v1.FabricItemSettings;
+import net.fabricmc.fabric.api.registry.FuelRegistry;
+import net.minecraft.entity.effect.StatusEffectInstance;
+import net.minecraft.entity.effect.StatusEffects;
 import net.minecraft.item.*;
 import net.minecraft.registry.Registries;
 import net.minecraft.registry.Registry;
 import net.minecraft.util.Identifier;
 import net.minecraft.util.Rarity;
+
+import java.util.List;
 
 public class ModItems {
     // Materials & Boss Drops
@@ -100,11 +109,130 @@ public class ModItems {
     public static final Item CINDER_WRAITH_SPAWN_EGG = registerItem("cinder_wraith_spawn_egg",
             new SpawnEggItem(ModEntities.CINDER_WRAITH, 0x1d0b14, 0xff6b29, new FabricItemSettings()));
 
+    // Boss Drops, Weapons & Forged Titan Armor
+    public static final Item TITAN_FORGEHAMMER = registerItem("titan_forgehammer",
+            new TitanForgehammerItem(new FabricItemSettings().fireproof().rarity(Rarity.EPIC).maxCount(1)));
+    public static final Item TITAN_LASER_CORE = registerItem("titan_laser_core",
+            new TitanLaserCoreItem(new FabricItemSettings().fireproof().rarity(Rarity.EPIC).maxDamage(400)));
+    public static final Item TITAN_FORGED_PLATING = registerItem("titan_forged_plating",
+            new Item(new FabricItemSettings().fireproof().rarity(Rarity.RARE)));
+    public static final Item TITAN_HELMET = registerItem("titan_helmet",
+            new TitanArmorItem(ArmorItem.Type.HELMET, new FabricItemSettings().fireproof().rarity(Rarity.EPIC)));
+    public static final Item TITAN_CHESTPLATE = registerItem("titan_chestplate",
+            new TitanArmorItem(ArmorItem.Type.CHESTPLATE, new FabricItemSettings().fireproof().rarity(Rarity.EPIC)));
+    public static final Item TITAN_LEGGINGS = registerItem("titan_leggings",
+            new TitanArmorItem(ArmorItem.Type.LEGGINGS, new FabricItemSettings().fireproof().rarity(Rarity.EPIC)));
+    public static final Item TITAN_BOOTS = registerItem("titan_boots",
+            new TitanArmorItem(ArmorItem.Type.BOOTS, new FabricItemSettings().fireproof().rarity(Rarity.EPIC)));
+    public static final Item ARCHON_CROWN = registerItem("archon_crown",
+            new ArchonCrownItem(new FabricItemSettings().fireproof().rarity(Rarity.EPIC)));
+    public static final Item ECLIPSE_ESSENCE = registerItem("eclipse_essence",
+            new Item(new FabricItemSettings().fireproof().rarity(Rarity.RARE)));
+
+    // 18 Raw Mob Drops & Abyssal Food
+    public static final Item MIDNIGHT_VENISON = registerItem("midnight_venison",
+            new Item(new FabricItemSettings().food(new FoodComponent.Builder().hunger(3).saturationModifier(0.3F).meat().build())));
+    public static final Item COOKED_MIDNIGHT_VENISON = registerItem("cooked_midnight_venison",
+            new Item(new FabricItemSettings().food(new FoodComponent.Builder()
+                    .hunger(9).saturationModifier(0.9F).meat()
+                    .statusEffect(new StatusEffectInstance(StatusEffects.NIGHT_VISION, 900, 0), 1.0F)
+                    .build())));
+    public static final Item LUMINOUS_ANTLER = registerItem("luminous_antler",
+            new Item(new FabricItemSettings()));
+    public static final Item BIOLUMINESCENT_JELLY = registerItem("bioluminescent_jelly",
+            new Item(new FabricItemSettings().food(new FoodComponent.Builder()
+                    .hunger(3).saturationModifier(0.4F).alwaysEdible()
+                    .statusEffect(new StatusEffectInstance(StatusEffects.SLOW_FALLING, 500, 0), 1.0F)
+                    .build())));
+    public static final Item FIREFLY_DUST = registerItem("firefly_dust",
+            new Item(new FabricItemSettings()));
+    public static final Item VOID_SILK = registerItem("void_silk",
+            new Item(new FabricItemSettings()));
+    public static final Item SPORE_GLAND = registerItem("spore_gland",
+            new Item(new FabricItemSettings()));
+    public static final Item CRYSTAL_CARAPACE = registerItem("crystal_carapace",
+            new Item(new FabricItemSettings()));
+    public static final Item VOID_MEMBRANE = registerItem("void_membrane",
+            new VoidMembraneItem(new FabricItemSettings()));
+    public static final Item CRYSTAL_PRISM = registerItem("crystal_prism",
+            new Item(new FabricItemSettings()));
+    public static final Item PRISM_SPARK = registerItem("prism_spark",
+            new Item(new FabricItemSettings()));
+    public static final Item OBSIDIAN_FANG = registerItem("obsidian_fang",
+            new Item(new FabricItemSettings()));
+    public static final Item FIREPROOF_ASH_LEATHER = registerItem("fireproof_ash_leather",
+            new Item(new FabricItemSettings().fireproof()));
+    public static final Item EMBER_FEATHER = registerItem("ember_feather",
+            new Item(new FabricItemSettings().fireproof()));
+    public static final Item PURPLE_MAGMA_GLAND = registerItem("purple_magma_gland",
+            new Item(new FabricItemSettings().fireproof()));
+    public static final Item CINDER_VEIL = registerItem("cinder_veil",
+            new Item(new FabricItemSettings().fireproof()));
+    public static final Item SHADOW_ESSENCE = registerItem("shadow_essence",
+            new Item(new FabricItemSettings()));
+    public static final Item VOID_ROCK_CORE = registerItem("void_rock_core",
+            new Item(new FabricItemSettings().fireproof()));
+
+    // 19 Crafted Gear, Weapons, Consumables, Arrows & Boss Summoners
+    public static final Item LEVITATION_ELIXIR = registerItem("levitation_elixir",
+            new ElixirItem(new FabricItemSettings().maxCount(16),
+                    "Confère Saut Boost III + Chute Lente (45s)",
+                    List.of(
+                            () -> new StatusEffectInstance(StatusEffects.JUMP_BOOST, 900, 2),
+                            () -> new StatusEffectInstance(StatusEffects.SLOW_FALLING, 900, 0)
+                    )));
+    public static final Item NIGHT_VISION_ELIXIR = registerItem("night_vision_elixir",
+            new ElixirItem(new FabricItemSettings().maxCount(16),
+                    "Confère Vision Nocturne (3 minutes)",
+                    List.of(() -> new StatusEffectInstance(StatusEffects.NIGHT_VISION, 3600, 0))));
+    public static final Item LIGHT_FLASK = registerItem("light_flask",
+            new SimpleThrownItem(new FabricItemSettings().maxCount(16), LightFlaskEntity::new, 1.4F, 12,
+                    "Lançable : Pose une source de lumière niv.15 & Vision Nocturne"));
+    public static final Item CANOPY_GRAPPLING_HOOK = registerItem("canopy_grappling_hook",
+            new CanopyGrapplingHookItem(new FabricItemSettings().maxDamage(320).rarity(Rarity.UNCOMMON)));
+    public static final Item SPORE_BOMB = registerItem("spore_bomb",
+            new SimpleThrownItem(new FabricItemSettings().maxCount(16), SporeBombEntity::new, 1.35F, 20,
+                    "Lançable : Explose en nuage de Poison II + Cécité"));
+    public static final Item SPORE_ARROW = registerItem("spore_arrow",
+            new SporeArrowItem(new FabricItemSettings()));
+    public static final Item CRYSTAL_SHIELD = registerItem("crystal_shield",
+            new CrystalShieldItem(new FabricItemSettings().maxDamage(1200).fireproof().rarity(Rarity.RARE)));
+    public static final Item VOID_GLIDER_CLOAK = registerItem("void_glider_cloak",
+            new VoidGliderCloakItem(new FabricItemSettings().rarity(Rarity.RARE)));
+    public static final Item CRYSTAL_STAFF = registerItem("crystal_staff",
+            new CrystalStaffItem(new FabricItemSettings().maxDamage(450).rarity(Rarity.RARE)));
+    public static final Item ABYSSAL_DUNGEON_COMPASS = registerItem("abyssal_dungeon_compass",
+            new AbyssalDungeonCompassItem(new FabricItemSettings().maxCount(1).rarity(Rarity.RARE)));
+    public static final Item OBSIDIAN_DAGGERS = registerItem("obsidian_daggers",
+            new ObsidianDaggersItem(new FabricItemSettings().maxDamage(1800).fireproof().rarity(Rarity.RARE)));
+    public static final Item ASH_BOOTS = registerItem("ash_boots",
+            new AshBootsItem(new FabricItemSettings().fireproof().rarity(Rarity.UNCOMMON)));
+    public static final Item EMBER_ARROW = registerItem("ember_arrow",
+            new EmberArrowItem(new FabricItemSettings().fireproof()));
+    public static final Item MAGMA_ORB = registerItem("magma_orb",
+            new SimpleThrownItem(new FabricItemSettings().maxCount(16).fireproof(), MagmaGlobEntity::new, 1.45F, 18,
+                    "Lançable : Orbe 3D explosif enflammant & appliquant Wither"));
+    public static final Item SMOKE_CLOAK = registerItem("smoke_cloak",
+            new SmokeCloakItem(new FabricItemSettings().maxDamage(64).rarity(Rarity.UNCOMMON)));
+    public static final Item SHADOW_PEARL = registerItem("shadow_pearl",
+            new SimpleThrownItem(new FabricItemSettings().maxCount(16), ShadowPearlEntity::new, 1.6F, 20,
+                    "Lançable : Téléportation courte sans aucun dégât de chute"));
+    public static final Item RESILIENCE_CHARM = registerItem("resilience_charm",
+            new ResilienceCharmItem(new FabricItemSettings().maxDamage(32).fireproof().rarity(Rarity.RARE)));
+    public static final Item ARCHON_SUMMON_SEAL = registerItem("archon_summon_seal",
+            new BossSummonItem(new FabricItemSettings().maxCount(4).fireproof().rarity(Rarity.EPIC), false));
+    public static final Item TITAN_SUMMON_CORE = registerItem("titan_summon_core",
+            new BossSummonItem(new FabricItemSettings().maxCount(4).fireproof().rarity(Rarity.EPIC), true));
+
     private static Item registerItem(String name, Item item) {
         return Registry.register(Registries.ITEM, new Identifier(AbyssalRealm.MOD_ID, name), item);
     }
 
     public static void registerModItems() {
         AbyssalRealm.LOGGER.info("Registering Mod Items for " + AbyssalRealm.MOD_ID);
+        // Ember Feather burns for 12 items (2400 ticks) in furnaces!
+        FuelRegistry.INSTANCE.add(EMBER_FEATHER, 2400);
+        TitanForgehammerItem.registerHammerEvents();
+        CrystalShieldItem.registerShieldEvents();
     }
 }
