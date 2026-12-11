@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I",
+    "I",
+    "S"
+  ],
+  "key": {
+    "I": { "item": "abyssalrealm:aetherium_ingot" },
+    "S": { "item": "minecraft:stick" }
+  },
+  "result": {
+    "item": "abyssalrealm:aetherium_sword",
+    "count": 1
+  }
+}

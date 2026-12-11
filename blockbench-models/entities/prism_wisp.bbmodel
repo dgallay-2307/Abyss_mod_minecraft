@@ -1,0 +1,508 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "modded_entity",
+    "box_uv": true
+  },
+  "name": "prism_wisp",
+  "model_identifier": "PrismWispModel",
+  "modded_entity_version": "1.17_yarn",
+  "resolution": {
+    "width": 64,
+    "height": 64
+  },
+  "elements": [
+    {
+      "name": "octa_a",
+      "box_uv": true,
+      "rescale": false,
+      "from": [
+        -3,
+        9,
+        -3
+      ],
+      "to": [
+        3,
+        15,
+        3
+      ],
+      "inflate": 0.0,
+      "origin": [
+        0,
+        12,
+        0
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "uv_offset": [
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "a7b4385f-de01-4238-b883-535540c0d911"
+    },
+    {
+      "name": "octa_b",
+      "box_uv": true,
+      "rescale": false,
+      "from": [
+        -2.5,
+        9.5,
+        -2.5
+      ],
+      "to": [
+        2.5,
+        14.5,
+        2.5
+      ],
+      "inflate": 0.0,
+      "origin": [
+        0,
+        12,
+        0
+      ],
+      "rotation": [
+        45,
+        0,
+        0
+      ],
+      "uv_offset": [
+        24,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "0f23998c-e1ae-4efd-b76b-a018d449c9eb"
+    },
+    {
+      "name": "prism_l",
+      "box_uv": true,
+      "rescale": false,
+      "from": [
+        5,
+        9,
+        -1.5
+      ],
+      "to": [
+        7.5,
+        16,
+        1.5
+      ],
+      "inflate": 0.0,
+      "origin": [
+        6,
+        12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        -18
+      ],
+      "uv_offset": [
+        44,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "98b51a88-58d4-4319-bd6f-016aded9d72f"
+    },
+    {
+      "name": "prism_r",
+      "box_uv": true,
+      "rescale": false,
+      "from": [
+        -7.5,
+        9,
+        -1.5
+      ],
+      "to": [
+        -5,
+        16,
+        1.5
+      ],
+      "inflate": 0.0,
+      "origin": [
+        -6,
+        12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        18
+      ],
+      "uv_offset": [
+        54,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "eeca7b68-4e08-4d6c-a3dc-f8ee37bdc36d"
+    },
+    {
+      "name": "crown",
+      "box_uv": true,
+      "rescale": false,
+      "from": [
+        -1.5,
+        16.5,
+        -1.5
+      ],
+      "to": [
+        1.5,
+        20,
+        1.5
+      ],
+      "inflate": 0.0,
+      "origin": [
+        0,
+        12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uv_offset": [
+        0,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            1,
+            1
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "7aad5329-aaf4-4b58-b525-9bdeea1315c5"
+    }
+  ],
+  "outliner": [
+    {
+      "name": "core",
+      "origin": [
+        0,
+        12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "f10eb8b9-5756-4d88-ac9e-4b85cdbe5ce8",
+      "export": true,
+      "children": [
+        "a7b4385f-de01-4238-b883-535540c0d911",
+        "0f23998c-e1ae-4efd-b76b-a018d449c9eb"
+      ]
+    },
+    {
+      "name": "orbit",
+      "origin": [
+        0,
+        12,
+        0
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "uuid": "aca986a5-0a60-438e-a005-5efac8274c3c",
+      "export": true,
+      "children": [
+        "98b51a88-58d4-4319-bd6f-016aded9d72f",
+        "eeca7b68-4e08-4d6c-a3dc-f8ee37bdc36d",
+        "7aad5329-aaf4-4b58-b525-9bdeea1315c5"
+      ]
+    }
+  ],
+  "textures": [
+    {
+      "name": "prism_wisp",
+      "folder": "entity",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 64,
+      "height": 64,
+      "uv_width": 64,
+      "uv_height": 64,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "f7fbbcc1-1ab6-473d-8938-e217a99f0926",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABACAYAAACqaXHeAAABD0lEQVR4nO3V0Q3CIBCA4c7gWD44hluYuIjzOIWP+ty4QBuMKCCkd+2RpvJ/CbG5UMJdD+y6gutpGDSjtE7O4Bzvz2hkYuJ13r9L50VeSfXx+CSbiSvy79wm9rtz74Z/zsWk60zNl86L+ES9tABpXJH/z4ZKhdCus3RepHYB3Lgcbg83/ObSWPbd8KgkrT0nNlmA2kcg7YBwTL0r7aRZx8zqEpReeOKYdQG0iWqH9YbDIljE1K2ujVslnTsqZh2guey0cemFp4ltrgCSC29OzLQAtY6A5t9hFbUvwbXzU/FfMfyim0tikf57fqPnVjTZAaWk2ylGqe1bOQ50AAAAAAAAAAAAAAAAAAAAAADg/4y34ZiToLAHlAAAAABJRU5ErkJggg=="
+    }
+  ]
+}

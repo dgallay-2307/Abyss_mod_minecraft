@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "top": "abyssalrealm:block/midnight_grass_block_top",
+    "bottom": "abyssalrealm:block/midnight_dirt",
+    "side": "abyssalrealm:block/midnight_grass_block_side"
+  }
+}

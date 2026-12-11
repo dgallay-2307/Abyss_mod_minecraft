@@ -1,0 +1,48 @@
+{
+  "type": "abyssalrealm:abyssal_realm_type",
+  "generator": {
+    "type": "minecraft:noise",
+    "settings": "abyssalrealm:abyssal_realm",
+    "biome_source": {
+      "type": "minecraft:multi_noise",
+      "biomes": [
+        {
+          "biome": "abyssalrealm:luminescent_forest",
+          "parameters": {
+            "temperature": 0.0,
+            "humidity": 0.5,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "abyssalrealm:crystal_peaks",
+          "parameters": {
+            "temperature": -0.433,
+            "humidity": -0.25,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        },
+        {
+          "biome": "abyssalrealm:corrupted_lands",
+          "parameters": {
+            "temperature": 0.433,
+            "humidity": -0.25,
+            "continentalness": 0.0,
+            "erosion": 0.0,
+            "weirdness": 0.0,
+            "depth": 0.0,
+            "offset": 0.0
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.5,
+  "downfall": 0.5,
+  "effects": {
+    "sky_color": 1052697,
+    "fog_color": 869463,
+    "water_color": 733857,
+    "water_fog_color": 338740,
+    "grass_color": 1714815,
+    "foliage_color": 2060191,
+    "particle": {
+      "options": {
+        "type": "minecraft:spore_blossom_air"
+      },
+      "probability": 0.025
+    },
+    "ambient_sound": "minecraft:ambient.crimson_forest.loop"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "abyssalrealm:shadow_stalker",
+        "weight": 70,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalrealm:canopy_weaver",
+        "weight": 85,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalrealm:spore_lurker",
+        "weight": 80,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalrealm:crystal_sentinel",
+        "weight": 30,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "creature": [
+      {
+        "type": "abyssalrealm:midnight_stag",
+        "weight": 80,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ],
+    "ambient": [
+      {
+        "type": "abyssalrealm:spore_jelly",
+        "weight": 75,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "abyssalrealm:abyssal_firefly",
+        "weight": 100,
+        "minCount": 3,
+        "maxCount": 6
+      },
+      {
+        "type": "abyssalrealm:void_manta",
+        "weight": 25,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "abyssalrealm:aetherium_ore"
+    ],
+    [],
+    [],
+    [
+      "abyssalrealm:shadow_wood_tree",
+      "abyssalrealm:abyssal_fern_patch",
+      "abyssalrealm:glowing_mushroom_patch",
+      "abyssalrealm:hanging_spore_vines"
+    ]
+  ]
+}

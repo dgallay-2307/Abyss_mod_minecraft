@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "corrupted_roots",
+  "model_identifier": "corrupted_roots",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "cross_a",
+      "box_uv": false,
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        }
+      },
+      "uuid": "b2cd1b14-bb53-452b-a180-faea21e34414"
+    },
+    {
+      "name": "cross_b",
+      "box_uv": false,
+      "from": [
+        0,
+        0,
+        8
+      ],
+      "to": [
+        16,
+        16,
+        8
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        -45,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        }
+      },
+      "uuid": "ee70366a-d687-4d8d-ae48-c23e5a1abdf9"
+    }
+  ],
+  "outliner": [
+    "b2cd1b14-bb53-452b-a180-faea21e34414",
+    "ee70366a-d687-4d8d-ae48-c23e5a1abdf9"
+  ],
+  "textures": [
+    {
+      "name": "corrupted_roots",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "1c10b5b5-8fc8-4269-b34f-2ef325b78447",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAiElEQVR4nGNgGJTgv++U/2Rr1hNW+X9SwgvDAKINFecW+Q8yBFksRswaxdD/1ZqYhiHbADIAZBA2PsggdAsYYBIgmwgZgC6HAnAphLHxakY3BN0AgpqRAwlZAzabscYIyP/Y/I2uGTmsiAoDogMQl80kBSAhQ0jSDGPDEg22FIpXM0wTOh/dEAAQKIIXvprULQAAAABJRU5ErkJggg=="
+    }
+  ]
+}

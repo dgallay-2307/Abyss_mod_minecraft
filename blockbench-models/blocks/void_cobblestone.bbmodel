@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "void_cobblestone",
+  "model_identifier": "void_cobblestone",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "void_cobblestone",
+      "box_uv": false,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "bd1692c9-ecaa-4882-8aad-5cc619cf88cb"
+    }
+  ],
+  "outliner": [
+    "bd1692c9-ecaa-4882-8aad-5cc619cf88cb"
+  ],
+  "textures": [
+    {
+      "name": "void_cobblestone",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "a2640011-5a4a-4d9e-b6e6-0292f8209df7",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAw0lEQVR4nIVSMQ4CMQzzgphuYGBjQTqJjQ3ExgvuG2z8i18eSiVXlnG5IVKapontGvvdtB4P83o+PVpUXsF6xfWytOC9vgETbaqoJtaf91eLyjmAd9AtHOZNCQEXQaEq/H/U9A10anqo9TQUSZz37dPhJ+GUEnSab6BwRKJ6dQ2cmw9xiq4VRty2uLOO9GXJTKqJUoIeaBrl7XqUwLoUSbyEwE3WETjPkagjk0UjbYmq39mNVNzSFyYzac8PAt888gHrX09vVj1/rD1eAAAAAElFTkSuQmCC"
+    }
+  ]
+}

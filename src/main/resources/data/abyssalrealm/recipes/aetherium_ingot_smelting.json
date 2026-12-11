@@ -1,0 +1,9 @@
+{
+  "type": "minecraft:smelting",
+  "ingredient": {
+    "item": "abyssalrealm:raw_aetherium"
+  },
+  "result": "abyssalrealm:aetherium_ingot",
+  "experience": 2.0,
+  "cookingtime": 200
+}

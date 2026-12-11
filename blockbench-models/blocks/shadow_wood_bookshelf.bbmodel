@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "shadow_wood_bookshelf",
+  "model_identifier": "shadow_wood_bookshelf",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "bookshelf",
+      "box_uv": false,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "c247c02a-b233-4a9c-9e58-5d0e3db74e5b"
+    }
+  ],
+  "outliner": [
+    "c247c02a-b233-4a9c-9e58-5d0e3db74e5b"
+  ],
+  "textures": [
+    {
+      "name": "shadow_wood_bookshelf",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "22ec6102-e79a-4dcc-8f12-0152b1303095",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA20lEQVR4nN3RoUsDcRjG8c+d4bjJ5h0cbk2EDYRDbBYtJkUtdjEN85Jl/4FRVg3mYdci1oHFZPMvMFjMP8OYc7hwMIP4pPd94H1eeL5RuXYYLKBoOSkWCojrtaZeZyhNMpAmmYd8G9x232b8pe4FuNofSZNMvdYUf0/7uLn7mieHsLd6PtcHrbwM3kMoGu0QXoSi0a68t/IyxNDffRwX8vwERhtH4H4wfnK82Qcrg0twffY67aB6XfMV/Q2MVbFN/F5nCLMYq2DbWj/46f8KxqrYdk5OMcXOv8D4Cb12bpOzp6kIAAAAAElFTkSuQmCC"
+    }
+  ]
+}

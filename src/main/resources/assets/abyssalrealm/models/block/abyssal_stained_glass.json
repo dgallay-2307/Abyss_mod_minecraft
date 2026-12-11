@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "abyssalrealm:block/abyssal_stained_glass"
+  }
+}

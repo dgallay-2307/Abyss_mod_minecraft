@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "carved_citadel_pillar",
+  "model_identifier": "carved_citadel_pillar",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "pillar",
+      "box_uv": false,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "5f5fc515-1aaa-4e10-8cf8-e8acdd552f1e"
+    }
+  ],
+  "outliner": [
+    "5f5fc515-1aaa-4e10-8cf8-e8acdd552f1e"
+  ],
+  "textures": [
+    {
+      "name": "carved_citadel_pillar",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "0456e2a5-6ffc-4278-b6e8-b861011c9add",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAApElEQVR4nGO0M0/+//bdEwZhIRkGcmhGbg6R/wwUABZpCR0UgVt79jOouThiVYxNjunN+/sMv/98Y+DmEmD4/PU1w/GFEAkBfkmGD5+eMXz49IxBgF+SgYGBgeH4QgaGz19fM3BzCTD8/vON4c37+wxM6LZsWX8Ap3OxyWEYQCrAMMAn0AGnYmxyo14YDF5gVFNwQMkLpCZlyjOTsb4/WdkYRgMA4uduZR430o8AAAAASUVORK5CYII="
+    }
+  ]
+}

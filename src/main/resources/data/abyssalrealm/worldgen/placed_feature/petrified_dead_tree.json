@@ -1,0 +1,42 @@
+{
+  "feature": "abyssalrealm:petrified_dead_tree",
+  "placement": [
+    {
+      "type": "minecraft:count_on_every_layer",
+      "count": 3
+    },
+    {
+      "type": "minecraft:biome"
+    },
+    {
+      "type": "minecraft:block_predicate_filter",
+      "predicate": {
+        "type": "minecraft:all_of",
+        "predicates": [
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              -1,
+              0
+            ],
+            "blocks": [
+              "abyssalrealm:charred_stone",
+              "abyssalrealm:scorched_ash_block",
+              "abyssalrealm:void_cobblestone"
+            ]
+          },
+          {
+            "type": "minecraft:matching_blocks",
+            "offset": [
+              0,
+              0,
+              0
+            ],
+            "blocks": "minecraft:air"
+          }
+        ]
+      }
+    }
+  ]
+}

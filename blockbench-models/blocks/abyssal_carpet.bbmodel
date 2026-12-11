@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "abyssal_carpet",
+  "model_identifier": "abyssal_carpet",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "carpet",
+      "box_uv": false,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        1,
+        16
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "484310fe-430c-45d7-83c5-688d1a6e4f09"
+    }
+  ],
+  "outliner": [
+    "484310fe-430c-45d7-83c5-688d1a6e4f09"
+  ],
+  "textures": [
+    {
+      "name": "abyssal_carpet",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "51980865-c2cf-4e46-a469-452334d56cc2",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA8UlEQVR4nK2TrY7CQBSFv7vpsgl1YFHI1lcVgWpSC2+AQiFJn6BrUQjCG4CktgIw1d3sC2Cp3AQQgyD8lE1pm3LNyUwy5373zIwYuqOoUobuqHiGUr+UVkN3lAZg2iCfCnfsFWoaRD5xKAB8APxswLU8GrUGSv3lqmt5mDZ3g+tif9jR/Grl6rVpigAodHh/2PHYVHtF0LV6ACzWk9R+ckzyCbpWj8G0zWDapt8ZZRJkZvBcWRloWQSL9YT5cARAGC1T5iL1Yhk8z14qg6K38L53EEQ+InWSY5KrQeT/zyAOBXN7MTPt17o6fd8IpOp3PgMvK/wZS3/1FAAAAABJRU5ErkJggg=="
+    }
+  ]
+}

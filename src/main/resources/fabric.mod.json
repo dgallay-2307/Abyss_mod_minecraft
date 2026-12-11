@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "abyssalrealm",
+  "version": "${version}",
+  "name": "Abyssal Realm",
+  "description": "A subterranean bioluminescent dimension mod with 3 biomes, 3 mobs, 2 procedural dungeons and epic bosses.",
+  "authors": [
+    "dgallay",
+    "Antigravity"
+  ],
+  "contact": {},
+  "license": "All Rights Reserved",
+  "icon": "assets/abyssalrealm/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.abyssalrealm.AbyssalRealm"
+    ],
+    "client": [
+      "com.abyssalrealm.client.AbyssalRealmClient"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "minecraft": "~1.20.1",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}

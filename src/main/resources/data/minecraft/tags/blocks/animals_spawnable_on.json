@@ -1,0 +1,11 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalrealm:midnight_grass_block",
+    "abyssalrealm:luminous_moss_block",
+    "abyssalrealm:void_rock",
+    "abyssalrealm:void_cobblestone",
+    "abyssalrealm:charred_stone",
+    "abyssalrealm:scorched_ash_block"
+  ]
+}

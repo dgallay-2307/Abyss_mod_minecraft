@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "abyssalrealm:block/abyssal_portal_ns"
+    },
+    "axis=z": {
+      "model": "abyssalrealm:block/abyssal_portal_ew"
+    }
+  }
+}

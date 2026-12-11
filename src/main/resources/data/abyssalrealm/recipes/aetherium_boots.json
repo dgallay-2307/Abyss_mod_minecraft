@@ -1,0 +1,14 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "I I",
+    "I I"
+  ],
+  "key": {
+    "I": { "item": "abyssalrealm:aetherium_ingot" }
+  },
+  "result": {
+    "item": "abyssalrealm:aetherium_boots",
+    "count": 1
+  }
+}

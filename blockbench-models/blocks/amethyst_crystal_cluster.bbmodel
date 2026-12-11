@@ -1,0 +1,443 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "amethyst_crystal_cluster",
+  "model_identifier": "amethyst_crystal_cluster",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "crys_center",
+      "box_uv": false,
+      "from": [
+        6.2,
+        0,
+        6.2
+      ],
+      "to": [
+        9.8,
+        12.5,
+        9.8
+      ],
+      "origin": [
+        8,
+        0,
+        8
+      ],
+      "rotation": [
+        0,
+        45,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "bb55915e-966b-4ffe-a3e4-2c9081bd8f2c"
+    },
+    {
+      "name": "crys_ne",
+      "box_uv": false,
+      "from": [
+        9.0,
+        0,
+        4.0
+      ],
+      "to": [
+        11.8,
+        8.5,
+        6.8
+      ],
+      "origin": [
+        10.4,
+        0,
+        5.4
+      ],
+      "rotation": [
+        0,
+        0,
+        -22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "c397b441-3960-49ff-9d6e-89d283897d73"
+    },
+    {
+      "name": "crys_sw",
+      "box_uv": false,
+      "from": [
+        4.0,
+        0,
+        9.0
+      ],
+      "to": [
+        6.8,
+        7.5,
+        11.8
+      ],
+      "origin": [
+        5.4,
+        0,
+        10.4
+      ],
+      "rotation": [
+        22.5,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "b3066889-cbe4-4c19-b9cb-a7beead0db43"
+    },
+    {
+      "name": "crys_nw",
+      "box_uv": false,
+      "from": [
+        3.5,
+        0,
+        3.8
+      ],
+      "to": [
+        6.0,
+        6.5,
+        6.3
+      ],
+      "origin": [
+        4.8,
+        0,
+        5.0
+      ],
+      "rotation": [
+        0,
+        0,
+        22.5
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "34aef27b-5d01-4a09-bc1a-8ee40ee7e355"
+    },
+    {
+      "name": "crys_se",
+      "box_uv": false,
+      "from": [
+        9.5,
+        0,
+        9.5
+      ],
+      "to": [
+        12.0,
+        5.5,
+        12.0
+      ],
+      "origin": [
+        10.7,
+        0,
+        10.7
+      ],
+      "rotation": [
+        -22.5,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "ce96d0bc-16cc-4b0f-9e1e-92a8bac22dcf"
+    }
+  ],
+  "outliner": [
+    "bb55915e-966b-4ffe-a3e4-2c9081bd8f2c",
+    "c397b441-3960-49ff-9d6e-89d283897d73",
+    "b3066889-cbe4-4c19-b9cb-a7beead0db43",
+    "34aef27b-5d01-4a09-bc1a-8ee40ee7e355",
+    "ce96d0bc-16cc-4b0f-9e1e-92a8bac22dcf"
+  ],
+  "textures": [
+    {
+      "name": "amethyst_crystal_cluster",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "68c32d2c-8962-4a45-b642-3c7325a239c3",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAAO0lEQVR4nGP4DwQMHyCYLPYwMODJjv//q3X2/98SA6FJYdsKpEEMIEcziIYbQI5mDANGvTDqBRCDXAwAqXm/UbUUpekAAAAASUVORK5CYII="
+    }
+  ]
+}

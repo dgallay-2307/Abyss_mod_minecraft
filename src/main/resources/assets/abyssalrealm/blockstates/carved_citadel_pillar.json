@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "abyssalrealm:block/carved_citadel_pillar"
+    },
+    "axis=z": {
+      "model": "abyssalrealm:block/carved_citadel_pillar_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "abyssalrealm:block/carved_citadel_pillar_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

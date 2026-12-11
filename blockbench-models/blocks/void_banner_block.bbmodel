@@ -1,0 +1,197 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "void_banner_block",
+  "model_identifier": "void_banner_block",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "crossbar",
+      "box_uv": false,
+      "from": [
+        1,
+        14,
+        13.5
+      ],
+      "to": [
+        15,
+        16,
+        15.8
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            2
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "bb27a47c-6154-4e89-9243-088030fac1d4"
+    },
+    {
+      "name": "cloth",
+      "box_uv": false,
+      "from": [
+        2,
+        -6,
+        14.2
+      ],
+      "to": [
+        14,
+        14.5,
+        15.2
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            1,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            1,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            1,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            1,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            1,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            1,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "2f4d33ff-780c-44f4-9a87-e6474cefe286"
+    }
+  ],
+  "outliner": [
+    "bb27a47c-6154-4e89-9243-088030fac1d4",
+    "2f4d33ff-780c-44f4-9a87-e6474cefe286"
+  ],
+  "textures": [
+    {
+      "name": "void_banner_block",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "86600031-30cd-475c-9c12-de7de40e00e9",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAABPUlEQVR4nLWSv0tCURiGn1PGRW6a4F1cXGwRHYICxxqCewlc3VwcGhtqcG50aGloaHDxn7hSS6OQ0hA4OdjicoULFnJx+Brk+usQV4oOHD44533f83C+j+LhhUgf+W1VpmHJvd3h9qlCYs9iMvO2qtdnD1y1SyjTsOTzzaNYsrc2T2Yew16X/SOLHYBmfaCJ7k5dhr0u7502j+ev2n2zPgCYB9QaOc0MoDKCygiAFlJr5JYBqwSh2WmBkU5hpFM4LbSQkADTsET6SCFpSzZ+LNJH8EWM3YO1jS+azjQs0QiiViSBWxZxy7JGgS+L80iCy+cTANwqBGOfYOzjVueP3bw423UhDJGRQkZKM692IbYkqGghicVwOT/MwX9OYlQN/+DPBLGvwFMqD9m4J5uij2lXMYVC0pbNEJVHgcc3jopuBXJdFVUAAAAASUVORK5CYII="
+    }
+  ]
+}

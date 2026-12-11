@@ -1,0 +1,14 @@
+{
+  "replace": false,
+  "values": [
+    "abyssalrealm:void_rock",
+    "abyssalrealm:purple_crystal_pillar",
+    "abyssalrealm:purple_crystal_block",
+    "abyssalrealm:aetherium_ore",
+    "abyssalrealm:charred_stone",
+    "abyssalrealm:purple_magma_block",
+    "abyssalrealm:citadel_stone",
+    "abyssalrealm:astral_crystal_block",
+    "abyssalrealm:abyssal_core_block"
+  ]
+}

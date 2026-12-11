@@ -1,0 +1,104 @@
+{
+  "has_precipitation": false,
+  "temperature": 0.2,
+  "downfall": 0.1,
+  "effects": {
+    "sky_color": 2033722,
+    "fog_color": 3804323,
+    "water_color": 4851854,
+    "water_fog_color": 2623048,
+    "particle": {
+      "options": {
+        "type": "minecraft:portal"
+      },
+      "probability": 0.02
+    },
+    "ambient_sound": "minecraft:ambient.warped_forest.loop"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "abyssalrealm:crystal_sentinel",
+        "weight": 75,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalrealm:obsidian_hound",
+        "weight": 85,
+        "minCount": 2,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalrealm:prism_wisp",
+        "weight": 65,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalrealm:canopy_weaver",
+        "weight": 45,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalrealm:rock_colossus",
+        "weight": 40,
+        "minCount": 1,
+        "maxCount": 1
+      }
+    ],
+    "creature": [
+      {
+        "type": "abyssalrealm:crystal_beetle",
+        "weight": 90,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ],
+    "ambient": [
+      {
+        "type": "abyssalrealm:void_manta",
+        "weight": 80,
+        "minCount": 2,
+        "maxCount": 4
+      },
+      {
+        "type": "abyssalrealm:spore_jelly",
+        "weight": 55,
+        "minCount": 2,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalrealm:abyssal_firefly",
+        "weight": 65,
+        "minCount": 2,
+        "maxCount": 5
+      }
+    ],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "abyssalrealm:aetherium_ore"
+    ],
+    [],
+    [],
+    [
+      "abyssalrealm:purple_crystal_spire",
+      "abyssalrealm:amethyst_crystal_cluster_patch",
+      "abyssalrealm:upside_down_shadow_tree",
+      "abyssalrealm:hanging_spore_vines"
+    ]
+  ]
+}

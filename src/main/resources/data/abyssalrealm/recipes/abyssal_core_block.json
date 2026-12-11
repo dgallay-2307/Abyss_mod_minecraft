@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CCC",
+    "CCC",
+    "CCC"
+  ],
+  "key": {
+    "C": { "item": "abyssalrealm:abyssal_core" }
+  },
+  "result": {
+    "item": "abyssalrealm:abyssal_core_block",
+    "count": 1
+  }
+}

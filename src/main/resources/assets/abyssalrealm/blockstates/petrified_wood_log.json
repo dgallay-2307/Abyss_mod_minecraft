@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=y": {
+      "model": "abyssalrealm:block/petrified_wood_log"
+    },
+    "axis=z": {
+      "model": "abyssalrealm:block/petrified_wood_log_horizontal",
+      "x": 90
+    },
+    "axis=x": {
+      "model": "abyssalrealm:block/petrified_wood_log_horizontal",
+      "x": 90,
+      "y": 90
+    }
+  }
+}

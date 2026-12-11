@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:block/cross",
+  "textures": {
+    "cross": "abyssalrealm:block/hanging_spore_vines"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "abyssal_portal",
+  "model_identifier": "abyssal_portal",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "portal_pane",
+      "box_uv": false,
+      "from": [
+        0,
+        0,
+        6
+      ],
+      "to": [
+        16,
+        16,
+        10
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": null
+        }
+      },
+      "uuid": "216bdf6a-35f6-46be-a7ba-6b2aaa391f4c"
+    }
+  ],
+  "outliner": [
+    "216bdf6a-35f6-46be-a7ba-6b2aaa391f4c"
+  ],
+  "textures": [
+    {
+      "name": "abyssal_portal",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "99ab4616-03e2-4410-b8d8-8d36ffcc9569",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAABACAYAAAATffeWAAAD7ElEQVR4AYTXsY+VRRQF8OfXYbRU80qziTZaaGG16BZGbay0sbCxdhsTLVxKsNDEZv8ECxvoKIAQWGArCigoCCQbOl6AEgLlsr9Jzpf7hmEhnNw795x7587MN7O704XvD2/C4S8P7x4HGtj55OqVzRO/ng+mxdG/b99bvXtkjv1fNV9t/PB2xFMlLj5ZPh0hYvbkh1vvsCnSOhCQeOPB3rPTl7cfV4jhgK7HhADCawfnnhPsr3Y3WRDD8XvoonVAQBjB5nJ7P/6b7NQnS1AZLt3e/RTEAvr4bOuAE0i0UTtntzYSq76YboG/ViDJiBHMfmZ/6/PKtQISoRJnftw7yJgv2az9/rQCEWo9PvvNZ9t3QCKIBSakXysQ8rv/Fh/FH9kk46a+suCFnxf3VSc0rhDD+YJh2AECCE99vft+hRguRVuBdGGjQrCEI+DAF9wKGKQIH8Eeh2imGz/9uRFoT5JOTt28tyIKxAMxGmgdCEgQcBN1A3wxoIEUyWTtNhJIgAhixYBGrBYxHl4mRI9apHLD78BZB1U88tsehJDkMbG+0198vGTF8Gx/kcTnAgQSDn9brZw98st/Fh+4yjhjXygL2ZNWIAJE8OKP5fzyKqJ4uGqnJEdgl6GK+LoCfma3sa0DwQoCb0BiJ/5etcc2Y1Yy2wpkdgHJLIEi139fPDLWFeBxYtAKcCoiYCX0X2nVDgtUgaNTCGqcb/9eKWA5CALo30AxoKFdK5BdRhAAcYUY0NC3AtYZkSAQgNdIAvDFfKU0cloB63N1T/7/10FgHOAhEzkNyezwMiFHGBVpHVSxVisqFz+dGM8FkmSNYJ2sdeOIR2gFCIgl2RwgZgHnmov1aJeJgLAn63hnc++WiWqM3zrgBHYWfL6uNISLNWH8qQ4k2iDH5w2IyMPiBIyr3njuQPKbfqhKgLrcuQDCOllrzTU2dq2dhtlrsm7nAgbEFR4S6E+nauYCCWatGce+9e9yGd9yTUj7SgEiBAEhiHmR+U4HRyM+LIAgcBrESeKLAw3MBWyQQA/iip5vBbKzijiBXvS6Me2kTW8AC8SICrEeeBO2DpACOWvHBgSAA7oKe9IuUxItBSLigyIwKtLuAhEkMTZnX7m+yLyEJDnrIGcfLrYWmf/kSZJ12czAGJfk3rYOIiB25hH5W6Fe68Rj7Uv7JUtglCwO3oPwdQJc6wBpENQ1JtYnmh3XCnBAIiDre+BXfjyE5zud9mueQeCn8ewf/dFRk73MiuMls2sdCORVIiD2kQWOVRxobf5coF8jAWEP8Yq5gGAtorrYCDiw+WsFiBVBABGIAx9wPjTayTqRFQggBC8S8JMY/UsAAAD//9XnrgkAAAAGSURBVAMAe+mn4ZokXxwAAAAASUVORK5CYII="
+    }
+  ]
+}

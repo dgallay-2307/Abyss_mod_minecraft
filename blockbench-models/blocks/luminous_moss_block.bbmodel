@@ -1,0 +1,115 @@
+{
+  "meta": {
+    "format_version": "4.10",
+    "model_format": "java_block",
+    "box_uv": false
+  },
+  "name": "luminous_moss_block",
+  "model_identifier": "luminous_moss_block",
+  "resolution": {
+    "width": 16,
+    "height": 16
+  },
+  "elements": [
+    {
+      "name": "luminous_moss_block",
+      "box_uv": false,
+      "from": [
+        0,
+        0,
+        0
+      ],
+      "to": [
+        16,
+        16,
+        16
+      ],
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "rotation": [
+        0,
+        0,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": 0
+        }
+      },
+      "uuid": "2e3e5deb-b2aa-4ec5-8e34-569ea4735e80"
+    }
+  ],
+  "outliner": [
+    "2e3e5deb-b2aa-4ec5-8e34-569ea4735e80"
+  ],
+  "textures": [
+    {
+      "name": "luminous_moss_block",
+      "folder": "block",
+      "namespace": "abyssalrealm",
+      "id": "0",
+      "width": 16,
+      "height": 16,
+      "uv_width": 16,
+      "uv_height": 16,
+      "mode": "bitmap",
+      "saved": true,
+      "uuid": "e468ab0e-d073-40db-a1b7-0c5cd1254ebd",
+      "source": "data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAABAAAAAQCAYAAAAf8/9hAAAA2ElEQVR4nIVSsQ0CQQxLSQMVHaKgpEZiCyQmYAEkBqCkhiHoWIw5DvnBJ2P8oohySnI+25ea748NsTxdhzzd7hprPKPHYI25OMxBNDQUQGvIqNX69ngjPVtbXO69yQEN9CarzRdQZzA7nH8uKzsGHyJoOW2Vk1jhIWVVaoxqQ2A49b4YoUhdbmhiR4DO4J9uNy0ycNd9D5J5BC+nzEGVRvPSwpVexk7QuDHd3qtkjK8xMsB9GwcAvawX0+usD9o/UjuALk36Tv0tXai4ysnUMdBy6j7gwP7dL4qS3KGXYfMmAAAAAElFTkSuQmCC"
+    }
+  ]
+}

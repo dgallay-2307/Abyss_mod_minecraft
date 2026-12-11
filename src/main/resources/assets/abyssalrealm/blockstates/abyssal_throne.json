@@ -1,0 +1,19 @@
+{
+  "variants": {
+    "facing=north": {
+      "model": "abyssalrealm:block/abyssal_throne"
+    },
+    "facing=east": {
+      "model": "abyssalrealm:block/abyssal_throne",
+      "y": 90
+    },
+    "facing=south": {
+      "model": "abyssalrealm:block/abyssal_throne",
+      "y": 180
+    },
+    "facing=west": {
+      "model": "abyssalrealm:block/abyssal_throne",
+      "y": 270
+    }
+  }
+}

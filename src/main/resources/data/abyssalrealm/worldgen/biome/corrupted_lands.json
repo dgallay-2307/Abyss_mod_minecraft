@@ -1,0 +1,85 @@
+{
+  "has_precipitation": false,
+  "temperature": 1.5,
+  "downfall": 0.0,
+  "effects": {
+    "sky_color": 3407872,
+    "fog_color": 2621450,
+    "water_color": 2162708,
+    "water_fog_color": 1048580,
+    "particle": {
+      "options": {
+        "type": "minecraft:ash"
+      },
+      "probability": 0.08
+    },
+    "ambient_sound": "minecraft:ambient.basalt_deltas.loop"
+  },
+  "spawners": {
+    "monster": [
+      {
+        "type": "abyssalrealm:shadow_stalker",
+        "weight": 75,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalrealm:magma_crawler",
+        "weight": 85,
+        "minCount": 1,
+        "maxCount": 3
+      },
+      {
+        "type": "abyssalrealm:cinder_wraith",
+        "weight": 80,
+        "minCount": 1,
+        "maxCount": 2
+      },
+      {
+        "type": "abyssalrealm:rock_colossus",
+        "weight": 45,
+        "minCount": 1,
+        "maxCount": 2
+      }
+    ],
+    "creature": [
+      {
+        "type": "abyssalrealm:ash_strider",
+        "weight": 90,
+        "minCount": 2,
+        "maxCount": 4
+      }
+    ],
+    "ambient": [
+      {
+        "type": "abyssalrealm:ember_crow",
+        "weight": 95,
+        "minCount": 2,
+        "maxCount": 5
+      }
+    ],
+    "water_creature": [],
+    "water_ambient": [],
+    "misc": []
+  },
+  "spawn_costs": {},
+  "carvers": {},
+  "features": [
+    [],
+    [],
+    [],
+    [],
+    [],
+    [],
+    [
+      "abyssalrealm:purple_magma_vein",
+      "abyssalrealm:aetherium_ore"
+    ],
+    [],
+    [],
+    [
+      "abyssalrealm:petrified_dead_tree",
+      "abyssalrealm:corrupted_roots_patch"
+    ]
+  ]
+}

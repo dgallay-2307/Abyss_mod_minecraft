@@ -1,0 +1,32 @@
+# Gradle & Fabric Loom
+.gradle/
+build/
+bin/
+out/
+
+# Minecraft runtime directory (worlds, logs, assets cache, crash reports)
+run/
+
+# IDE & Editors
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.classpath
+.project
+.factorypath
+
+# Logs & Crash dumps
+*.log
+hs_err_pid*
+replay_pid*
+
+# Python
+__pycache__/
+*.py[cod]
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "abyssalrealm:block/carved_citadel_pillar_top",
+    "side": "abyssalrealm:block/carved_citadel_pillar"
+  }
+}
